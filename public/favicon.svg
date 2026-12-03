@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Hälsokollen">
+<rect width="512" height="512" rx="96" fill="#2F6F8F"/>
+<path d="M256 392c-90-62-134-110-134-166a74 74 0 0 1 134-42 74 74 0 0 1 134 42c0 56-44 104-134 166z" fill="#FBF7EF"/>
+<polyline points="150,256 205,256 232,200 268,318 296,256 362,256" fill="none" stroke="#2F6F8F" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="410" cy="102" r="34" fill="#E8B94A"/>
+</svg>

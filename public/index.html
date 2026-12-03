@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<title>Hälsokollen – kropp och hälsa, åk 7–9</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-03">
+<meta name="description" content="Hälsokollen i biologi åk 7–9: vad kroppen behöver av sömn, mat, rörelse och vatten, vad som händer i kroppen vid stress, nikotin och alkohol, och hur hälsoproblem begränsas. Frågor läses upp med förinspelad röst.">
+<meta name="theme-color" content="#FBF7EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="startskarm">
+  <div class="startinre">
+    <div id="startkotte" aria-hidden="true"></div>
+    <h1>Hälsokollen</h1>
+    <p class="starttext">Vad behöver kroppen för att må bra – och vad händer i kroppen när den får för lite sömn, för mycket stress eller nikotin? I nivå 1 väljer du det som är bäst för hälsan, i nivå 2 vad som händer i kroppen och i nivå 3 vad som begränsar hälsoproblem, för en person och för hela samhället. Fel kostar inget: rätt bricka lyser upp efter två försök och du kör vidare.</p>
+    <button id="spela" class="play" type="button">Spela</button>
+    <p class="starttext liten">Åk 7–9, biologi. En runda tar ungefär fem minuter.</p>
+    <div class="larare">
+      <h2>För dig som är vuxen</h2>
+      <p><strong>Lgr22, biologi åk 7–9:</strong> ”Hur den psykiska och fysiska hälsan påverkas av levnadsförhållanden, kost, sömn, motion, stress och beroendeframkallande medel samt hur hälsoproblem kan begränsas på individ- och samhällsnivå.” (BI.7-9.2.3)</p>
+      <p>Appen tränar hela punkten i tre steg: nivå 1 levnadsvanorna (sömn, frukost, rörelse, vatten, skärm före sänggåendet), nivå 2 vad som händer i kroppen (hjärnan och minnet, hjärtat, adrenalin och kortisol, nikotin, alkohol och levern) och nivå 3 hur hälsoproblem begränsas (fasta tider och stöd, rökfria skolgårdar och åldersgräns, elevhälsa, stöd att sluta, idrottsplatser för alla).</p>
+      <p>Fakta bygger på Folkhälsomyndigheten, Livsmedelsverket, Vårdguiden 1177 och Världshälsoorganisationens rekommendation om minst 60 minuters rörelse om dagen för barn och unga; sömnrådet åtta till tio timmar för tonåringar kommer från American Academy of Sleep Medicine. Kunskapskravet är citerat ordagrant ur Skolverket, Lgr22. Frågorna läses upp med förinspelad röst och står också skrivna, så appen fungerar med ljudet avstängt. Inga konton, ingen reklam, inga länkar ut, inga uppgifter om barn.</p>
+    </div>
+    <p class="version">Version 1 · uppdaterad 2026-12-03</p>
+  </div>
+</div>
+
+<header id="hud" hidden>
+  <button id="nivaKnapp" type="button" aria-label="Byt nivå">Nivå 1</button>
+  <span class="stjarna" aria-hidden="true">★</span><span id="stjarnText" aria-label="stjärnor i denna nivå">0</span>
+  <span id="prickar" aria-hidden="true"></span>
+  <button id="ljud" type="button" aria-label="Stäng av ljudet" aria-pressed="true">🔊</button>
+</header>
+
+<main id="spel" hidden>
+  <p id="fragText" aria-live="polite"></p>
+  <div id="scen" role="img" aria-label="Bild till frågan">
+    <canvas id="duk"></canvas>
+    <div id="kotte" aria-hidden="true"></div>
+  </div>
+  <div id="svar" role="group" aria-label="Svar"></div>
+  <p id="svarText" aria-live="polite"></p>
+</main>
+
+<div id="ruta" hidden>
+  <div class="ruteinre">
+    <div id="rutaKotte" aria-hidden="true"></div>
+    <p id="rutaText"></p>
+    <div id="rutaSiffra"></div>
+    <button id="rutaKnapp" type="button" aria-label="Nästa nivå">▶</button>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
